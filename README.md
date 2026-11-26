@@ -17,7 +17,6 @@ I enjoy building practical tools, exploring new technologies, and continuously l
 
 - 🤖 Artificial Intelligence
 - 🐍 Python
-- 🌐 HTML & CSS
 - ⚙️ Automation
 - 📖 Open Source
 
